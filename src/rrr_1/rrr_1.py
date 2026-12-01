@@ -14,4 +14,9 @@ def hello_world(message):
 
 def calculate_mean(values):
     """計算算術平均數。"""
+
+    # 檢查是否為空集合
+    if not values:
+        raise ValueError("values must not be empty")
+
     return sum(values) / len(values)
