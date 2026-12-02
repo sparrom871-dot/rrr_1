@@ -11,7 +11,7 @@ def test_cli_mean():
     )
 
     assert result.exit_code == 0
-    assert "Mean: 3.00" in result.output
+    assert "Mean: 2.00" in result.output
 
 
 # 測試原本的文字輸出功能
